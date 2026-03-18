@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - CET138</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="html.html">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html" class="active">JavaScript</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1>JavaScript Interactivity</h1>
+      <img
+        src="https://www.devopsschool.com/blog/wp-content/uploads/2022/02/javascript-illustration.png"
+        alt="Coding Frameworks"
+        class="img-fluid mb-4"
+        style="
+          border-radius: 8px;
+          max-height: 300px;
+          width: 100%;
+          object-fit: cover;
+        "
+      />
+
+      <!-- ===== WHAT IS JAVASCRIPT ===== -->
+      <section class="content-text">
+        <p>
+          JavaScript (often shortened to JS) is a
+          <strong>programming language</strong> that runs directly in the web
+          browser. It was created by Brendan Eich at Netscape in just 10 days in
+          1995. Despite its rushed origins, it became the standard scripting
+          language of the web and is now one of the most widely used programming
+          languages in the world. JavaScript can also run on the server side
+          using <strong>Node.js</strong>, making it a true full stack language.
+        </p>
+        <p>
+          While HTML provides the structure of a page and CSS controls how it
+          looks, JavaScript controls <em>what it does</em>. It turns a static
+          document into a dynamic, interactive application. Every time you see a
+          page update without refreshing, a form validate before submission, a
+          dropdown menu open, or an animation play — that is JavaScript at work.
+        </p>
+
+        <h3>What Can JavaScript Do?</h3>
+        <ul>
+          <li>
+            Respond to user events such as clicks, key presses, mouse movements,
+            and form submissions.
+          </li>
+          <li>
+            Read and change the content of a page in real time without reloading
+            (DOM manipulation).
+          </li>
+          <li>
+            Validate form data on the client side before it is sent to the
+            server.
+          </li>
+          <li>
+            Fetch data from external APIs and display it on the page without a
+            page reload (using <code>fetch()</code>).
+          </li>
+          <li>
+            Store data in the browser using <code>localStorage</code> or
+            <code>sessionStorage</code>.
+          </li>
+          <li>
+            Create animations, timers, and countdowns using
+            <code>setTimeout()</code> and <code>setInterval()</code>.
+          </li>
+          <li>Build complete server-side applications using Node.js.</li>
+        </ul>
+
+        <h3>The DOM (Document Object Model)</h3>
+        <p>
+          When a browser loads an HTML page, it parses the HTML and builds an
+          in-memory tree structure called the
+          <strong>Document Object Model (DOM)</strong>. Every HTML element
+          becomes a node in this tree, and every node is a JavaScript object
+          with properties and methods. JavaScript can interact with the DOM to
+          read, change, add, or remove any element on the page in real time.
+        </p>
+        <p>
+          For example, <code>document.getElementById('title')</code> returns the
+          element with <code>id="title"</code> as a JavaScript object. You can
+          then change its text with
+          <code>element.textContent = 'New title'</code>, change its style with
+          <code>element.style.color = 'green'</code>, or add a new CSS class
+          with <code>element.classList.add('highlight')</code>. All of these
+          changes happen instantly in the browser without any server
+          communication.
+        </p>
+
+        <h3>Events and Event Listeners</h3>
+        <p>
+          JavaScript is <strong>event-driven</strong>. Rather than running from
+          top to bottom like a script, most JavaScript code waits for something
+          to happen — an event — and then responds. You attach a function to an
+          element using <code>addEventListener()</code>. The function runs every
+          time that event fires on that element.
+        </p>
+        <p>
+          Common events include: <code>click</code> (mouse click),
+          <code>input</code> (user types in a field), <code>submit</code> (form
+          submitted), <code>keydown</code> / <code>keyup</code> (keyboard),
+          <code>mouseover</code> (mouse enters element), <code>load</code> (page
+          finishes loading), and <code>DOMContentLoaded</code> (HTML has been
+          parsed).
+        </p>
+
+        <h3>Variables and Data Types</h3>
+        <p>
+          JavaScript variables are declared with <code>var</code>,
+          <code>let</code>, or <code>const</code>. <code>const</code> is used
+          for values that should not be reassigned. <code>let</code> is used for
+          values that may change. <code>var</code> is the older way and has
+          looser scoping rules — in modern JavaScript, <code>let</code> and
+          <code>const</code> are preferred. JavaScript is
+          <strong>dynamically typed</strong>, meaning you do not declare what
+          type a variable holds — the type is inferred automatically. Core types
+          include strings (<code>"hello"</code>), numbers (<code>42</code>,
+          <code>3.14</code>), booleans (<code>true</code> / <code>false</code>),
+          arrays (<code>[1, 2, 3]</code>), and objects (<code
+            >{ name: "Alice", age: 20 }</code
+          >).
+        </p>
+
+        <h3>Functions</h3>
+        <p>
+          A function is a named, reusable block of code. It is defined with the
+          <code>function</code> keyword, can accept input
+          <strong>parameters</strong>, and can return a value with
+          <code>return</code>. Functions keep code organised, avoid repetition,
+          and make programs easier to test. JavaScript also supports
+          <strong>arrow functions</strong> — a shorter syntax introduced in ES6:
+          <code>const greet = (name) => 'Hello, ' + name;</code>.
+        </p>
+
+        <h3>Conditional Logic and Loops</h3>
+        <p>
+          JavaScript uses <code>if</code>, <code>else if</code>, and
+          <code>else</code> for conditional logic. This lets the program make
+          decisions based on data. Loops — <code>for</code>, <code>while</code>,
+          and <code>forEach</code> — repeat a block of code multiple times, for
+          example to loop through a list of items and create HTML elements for
+          each one.
+        </p>
+
+        <h3>DOMContentLoaded</h3>
+        <p>
+          It is best practice to wrap all JavaScript code inside a
+          <code>DOMContentLoaded</code> event listener. This ensures the script
+          runs only after the complete HTML document has been parsed and all
+          elements exist in the DOM — avoiding errors when trying to select
+          elements that have not yet loaded.
+        </p>
+
+        <h3>Events and Event Listeners — Code Example</h3>
+        <div class="code-block">
+          <pre>
+document.addEventListener('DOMContentLoaded', function() {
+
+    // Select the button element by its ID
+    var myButton = document.getElementById('myBtn');
+
+    // Listen for a click event
+    myButton.addEventListener('click', function() {
+        console.log('Button was clicked!');
+    });
+
+});
+</pre
+          >
+        </div>
+
+        <h3>Variables and Functions — Code Example</h3>
+        <div class="code-block">
+          <pre>
+var name = "Alice";       // string
+let age = 20;             // number (can be reassigned)
+const PI = 3.14159;       // number (cannot be reassigned)
+
+function greet(person) {
+    return "Hello, " + person + "!";
+}
+
+console.log(greet("Alice")); // Hello, Alice!
+
+// Arrow function equivalent
+const greetArrow = (person) => "Hello, " + person + "!";
+</pre
+          >
+        </div>
+      </section>
+
+      <!-- ===== EXAMPLE 1: Text toggle ===== -->
+      <h2>Working Example 1: DOM Text Manipulation</h2>
+      <p>
+        Demonstrates <code>getElementById</code>, <code>textContent</code>,
+        <code>style</code> properties, event listeners, and
+        <code>if/else</code> logic.
+      </p>
+      <div class="interactive-box">
+        <p id="demo-text">
+          This text will change when you click the button below.
+        </p>
+        <button id="changeTextBtn" class="btn">Click Me!</button>
+        <button id="resetTextBtn" class="btn btn-reset">Reset</button>
+      </div>
+
+      <!-- ===== EXAMPLE 2: Character counter ===== -->
+      <h2>Working Example 2: Live Character Counter</h2>
+      <p>
+        Demonstrates a real-time <code>input</code> event listener and
+        conditional colour changes using <code>if/else</code>.
+      </p>
+      <div class="interactive-box">
+        <label
+          for="char-input"
+          style="font-weight: bold; display: block; margin-bottom: 8px"
+          >Type something (max 50 characters):</label
+        >
+        <textarea
+          id="char-input"
+          class="demo-input"
+          rows="3"
+          maxlength="50"
+          style="width: 100%; resize: vertical"
+          placeholder="Start typing..."
+        ></textarea>
+        <p
+          id="char-count"
+          style="
+            margin-top: 8px;
+            font-family: &quot;Courier New&quot;, monospace;
+            font-size: 0.9rem;
+            color: #2e7d32;
+          "
+        >
+          Characters used: <span id="char-num">0</span> / 50
+        </p>
+      </div>
+
+      <!-- ===== EXAMPLE 3: To-Do list ===== -->
+      <h2>Working Example 3: Dynamic To-Do List</h2>
+      <p>
+        Demonstrates <code>createElement</code>, <code>appendChild</code>,
+        <code>removeChild</code>, and dynamic DOM building.
+      </p>
+      <div class="interactive-box">
+        <div class="demo-form">
+          <input
+            type="text"
+            id="todo-input"
+            class="demo-input"
+            placeholder="Enter a task..."
+          />
+          <button id="todo-add" class="btn">Add Task</button>
+        </div>
+        <ul
+          id="todo-list"
+          style="margin-top: 15px; padding-left: 0; list-style: none"
+        ></ul>
+        <p
+          id="todo-empty"
+          style="color: #888; font-size: 0.9rem; margin-top: 8px"
+        >
+          No tasks yet. Add one above.
+        </p>
+      </div>
+
+      <!-- ===== JS GALLERY: AUTO-SCROLLING CAROUSEL ===== -->
+      <h2>My Project: Animal Gallery with JavaScript</h2>
+      <p>
+        Below is the
+        <strong>same gallery from the HTML, CSS, and Bootstrap pages</strong>,
+        now enhanced with <strong>JavaScript</strong>. JavaScript powers an
+        <strong>auto-scrolling image carousel</strong> — the images slide
+        through automatically every 3 seconds. You can also use the arrow
+        buttons to navigate manually, and the dot indicators show which slide is
+        active.
+      </p>
+      <p>
+        <strong>JavaScript concepts demonstrated:</strong>
+        <code>setInterval()</code> to run code on a timer,
+        <code>clearInterval()</code> to pause it, array indexing to track the
+        current slide, <code>style</code> manipulation to show/hide images,
+        <code>createElement</code> and <code>appendChild</code> to build
+        controls dynamically, and <code>addEventListener</code> on buttons for
+        manual navigation.
+      </p>
+
+      <!-- Auto-scrolling carousel -->
+      <div
+        id="js-carousel"
+        style="
+          position: relative;
+          width: 100%;
+          max-width: 520px;
+          margin: 20px auto;
+          user-select: none;
+        "
+      >
+        <!-- Slides wrapper -->
+        <div
+          id="carousel-slides"
+          style="
+            position: relative;
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 3px solid #f59e0b;
+            box-shadow: 0 6px 24px rgba(33, 33, 33, 0.18);
+          "
+        >
+          <img
+            src="dog.jpg"
+            alt="Dog"
+            class="carousel-slide"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              opacity: 0;
+              transition: opacity 0.7s ease;
+            "
+          />
+          <img
+            src="cat.jpg"
+            alt="Cat"
+            class="carousel-slide"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              opacity: 0;
+              transition: opacity 0.7s ease;
+            "
+          />
+          <img
+            src="lion.jpg"
+            alt="Lion"
+            class="carousel-slide"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              opacity: 0;
+              transition: opacity 0.7s ease;
+            "
+          />
+          <img
+            src="cheetah.jpeg"
+            alt="Cheetah"
+            class="carousel-slide"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              opacity: 0;
+              transition: opacity 0.7s ease;
+            "
+          />
+          <img
+            src="panda.jpg"
+            alt="Panda"
+            class="carousel-slide"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              opacity: 0;
+              transition: opacity 0.7s ease;
+            "
+          />
+
+          <!-- Label overlay -->
+          <div
+            id="carousel-label"
+            style="
+              position: absolute;
+              bottom: 0;
+              left: 0;
+              right: 0;
+              background: rgba(33, 33, 33, 0.65);
+              color: #fde68a;
+              text-align: center;
+              padding: 8px 0;
+              font-size: 0.9rem;
+              font-weight: bold;
+              letter-spacing: 0.05em;
+            "
+          ></div>
+        </div>
+
+        <!-- Prev / Next buttons -->
+        <button
+          id="carousel-prev"
+          style="
+            position: absolute;
+            top: 50%;
+            left: -18px;
+            transform: translateY(-50%);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #212121;
+            border: 2px solid #f59e0b;
+            color: #f59e0b;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: background 0.2s;
+          "
+        >
+          &#8249;
+        </button>
+        <button
+          id="carousel-next"
+          style="
+            position: absolute;
+            top: 50%;
+            right: -18px;
+            transform: translateY(-50%);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #212121;
+            border: 2px solid #f59e0b;
+            color: #f59e0b;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: background 0.2s;
+          "
+        >
+          &#8250;
+        </button>
+
+        <!-- Dot indicators -->
+        <div
+          id="carousel-dots"
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 12px;
+          "
+        ></div>
+
+        <!-- Play/Pause toggle -->
+        <div style="text-align: center; margin-top: 10px">
+          <button
+            id="carousel-toggle"
+            style="
+              background: none;
+              border: 1px solid #f59e0b;
+              color: #d97706;
+              padding: 4px 16px;
+              border-radius: 20px;
+              font-size: 0.8rem;
+              cursor: pointer;
+              font-weight: 600;
+              letter-spacing: 0.05em;
+            "
+          >
+            ⏸ Pause
+          </button>
+        </div>
+      </div>
+
+      <p
+        style="
+          font-size: 0.85rem;
+          color: #555;
+          margin-top: 6px;
+          text-align: center;
+        "
+      >
+        <em
+          >Images auto-scroll every 3 seconds. Use arrows or dots to navigate
+          manually.</em
+        >
+      </p>
+
+      <!-- ===== SCREENSHOT ===== -->
+      <h2>JavaScript Code Screenshot</h2>
+      <p style="color: #555; font-size: 0.9rem">
+        Screenshot of JavaScript code from my project:
+      </p>
+      <img
+        src="javascriptsc.png"
+        alt="JavaScript Code Screenshot"
+        class="screenshot-img"
+        onerror="
+          this.style.display = 'none';
+          document.getElementById('js-placeholder').style.display = 'block';
+        "
+      />
+    </main>
+
+    <footer class="footer">
+      <p>CET138 Full Stack Development &mdash; Student Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

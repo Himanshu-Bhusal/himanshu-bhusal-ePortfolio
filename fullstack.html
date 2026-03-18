@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development - CET138</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for database icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fullstack.html" class="active">Full Stack</a></li>
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html">CSS</a></li>
+            <li><a href="bootstrap.html">Bootstrap</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>What is Full Stack Development?</h1>
+        <img src="https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?q=80&w=1000&auto=format&fit=crop" alt="Full Stack Illustration" class="page-image">
+
+        <!-- ===== INTRODUCTION ===== -->
+        <section class="content-text">
+            <p>
+                Full stack development refers to the practice of working across <strong>all layers</strong> of a web application — from what the user sees in their browser, to the server that processes requests, to the database that stores data. A developer who is comfortable working across all these layers is known as a <strong>full stack developer</strong>.
+            </p>
+            <p>
+                The term "stack" refers to the collection of technologies that are stacked on top of each other to form a complete application. Each layer has a specific responsibility, and they all communicate with each other to deliver a seamless experience to the end user.
+            </p>
+            <p>
+                Full stack development has become increasingly important in the industry because businesses value developers who can understand the big picture — not just one isolated part of it. It also makes collaboration easier, because a full stack developer can speak the language of both the frontend designer and the backend engineer.
+            </p>
+        </section>
+
+        <!-- ===== ARCHITECTURE DIAGRAM ===== -->
+        <h2>The Three Layers of a Web Application</h2>
+        <div class="arch-diagram">
+            <div class="arch-box" style="background-color:#212121;">
+                <strong>&#127760; Frontend (Client Side)</strong>
+                <span>HTML &bull; CSS &bull; JavaScript &bull; React &bull; Angular</span>
+            </div>
+            <div class="arch-arrow">&#8595; HTTP Request / JSON Response &#8595;</div>
+            <div class="arch-box" style="background-color:#2e2e2e;">
+                <strong>&#128196; Backend (Server Side)</strong>
+                <span>Node.js &bull; Express &bull; Python &bull; PHP &bull; Django</span>
+            </div>
+            <div class="arch-arrow">&#8595; SQL Query / Document Query &#8595;</div>
+            <div class="arch-box" style="background-color:#3a3a3a;">
+                <strong>&#128452; Database</strong>
+                <span>MySQL &bull; PostgreSQL &bull; MongoDB &bull; Firebase</span>
+            </div>
+        </div>
+
+        <!-- ===== FRONTEND ===== -->
+        <section class="content-text">
+            <h3>Frontend Development (Client Side)</h3>
+            <p>
+                The frontend is everything the user directly sees and interacts with inside their web browser. It is responsible for the <strong>visual layout, user interface, and user experience</strong> of the application. A well-built frontend feels fast, intuitive, and visually clear.
+            </p>
+            <p>
+                Frontend development is built on three core technologies that work together:
+            </p>
+            <ul>
+                <li>
+                    <strong>HTML</strong> — defines the structure and content of the page. Every heading, paragraph, image, form, and link is created with HTML tags. It is the skeleton of the web page.
+                </li>
+                <li>
+                    <strong>CSS</strong> — controls the visual presentation. It sets colours, fonts, spacing, and layout. CSS is what makes a plain HTML page look like a polished, professional website.
+                </li>
+                <li>
+                    <strong>JavaScript</strong> — adds behaviour and interactivity. It responds to user actions (like button clicks), updates content without reloading the page, and communicates with the backend by sending HTTP requests.
+                </li>
+            </ul>
+            <p>
+                Modern frontend development also uses <strong>frameworks and libraries</strong> such as React, Vue, and Angular. These tools provide pre-built components and structured ways to build complex user interfaces more efficiently. However, they are all built on top of the three core technologies above.
+            </p>
+            <p>
+                Good frontend developers also think about <strong>responsive design</strong> — ensuring the application works well on mobile phones, tablets, and desktops. Tools like Bootstrap help with this by providing a pre-built responsive grid system.
+            </p>
+
+            <!-- ===== BACKEND ===== -->
+            <h3>Backend Development (Server Side)</h3>
+            <p>
+                The backend is the part of the application that the user never sees. It runs on a <strong>remote server</strong> and handles all the logic, data processing, and security of the application. When a user fills in a form and clicks submit, it is the backend that receives that data, validates it, processes it, and decides what to do with it.
+            </p>
+            <p>
+                Key responsibilities of the backend include:
+            </p>
+            <ul>
+                <li><strong>Business logic</strong> — the rules that govern how data is processed. For example, checking that a username is not already taken before creating a new account.</li>
+                <li><strong>Authentication and authorisation</strong> — verifying who a user is (login) and what they are allowed to do (permissions).</li>
+                <li><strong>API creation</strong> — building endpoints that the frontend can call to get or send data. These are usually REST APIs that communicate using JSON.</li>
+                <li><strong>Database communication</strong> — writing queries to read, insert, update, or delete records in the database on behalf of the frontend.</li>
+                <li><strong>Security</strong> — protecting against attacks such as SQL injection, cross-site scripting (XSS), and unauthorised access.</li>
+            </ul>
+            <p>
+                Common backend languages and frameworks include <strong>Node.js with Express</strong> (JavaScript on the server), <strong>Python with Django or Flask</strong>, <strong>PHP with Laravel</strong>, and <strong>Java with Spring Boot</strong>. Each has its own strengths depending on the type of application being built.
+            </p>
+
+            <h3>How Frontend and Backend Communicate</h3>
+            <p>
+                The frontend and backend communicate through <strong>HTTP requests</strong>. When a user performs an action — such as logging in or submitting a form — the frontend sends an HTTP request to a backend API endpoint. The most common request types are:
+            </p>
+            <ul>
+                <li><strong>GET</strong> — retrieve data (e.g. load a list of products)</li>
+                <li><strong>POST</strong> — send new data to the server (e.g. create a new user account)</li>
+                <li><strong>PUT / PATCH</strong> — update existing data (e.g. edit a profile)</li>
+                <li><strong>DELETE</strong> — remove data (e.g. delete a post)</li>
+            </ul>
+            <p>
+                The server processes the request and sends back a <strong>JSON response</strong>. JSON (JavaScript Object Notation) is a lightweight text format that both the frontend and backend can easily read and write. For example, a response might look like: <code>{ "status": "ok", "user": { "id": 1, "name": "Alice" } }</code>
+            </p>
+
+            <!-- ===== DATABASE ===== -->
+            <h3>Databases</h3>
+            <p>
+                A database is where all the application's <strong>persistent data</strong> is stored — data that must survive when the server restarts or the user closes the browser. Without a database, a web application would forget everything as soon as the page was closed.
+            </p>
+            <p>
+                There are two main categories of database:
+            </p>
+            <ul>
+                <li>
+                    <strong>Relational databases (SQL)</strong> — data is stored in structured <em>tables</em> with rows and columns, similar to a spreadsheet. Tables are linked together through relationships using foreign keys. The query language SQL (Structured Query Language) is used to interact with the data. Examples include <strong>MySQL</strong>, <strong>PostgreSQL</strong>, and <strong>SQLite</strong>. These are best for applications with well-defined, consistent data structures.
+                </li>
+                <li>
+                    <strong>NoSQL databases</strong> — data is stored as flexible <em>documents</em>, key-value pairs, or graphs rather than rigid tables. This makes them easier to scale horizontally and better suited for unstructured or rapidly changing data. Examples include <strong>MongoDB</strong> (documents), <strong>Firebase</strong> (real-time key-value), and <strong>Redis</strong> (in-memory key-value). These are popular for modern web apps and real-time applications.
+                </li>
+            </ul>
+            <p>
+                The backend communicates with the database by sending <strong>queries</strong>. In a relational database, this might be a SQL statement like <code>SELECT * FROM users WHERE id = 1</code>. In MongoDB, it might be <code>db.users.findOne({ id: 1 })</code>. Either way, the database returns the requested data to the backend, which then formats it and sends it on to the frontend.
+            </p>
+        </section>
+
+        <!-- ===== DATABASE ICONS ===== -->
+        <h2>Common Databases Used in Full Stack Development</h2>
+        <div class="db-icons">
+            <div class="db-icon-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                MySQL
+            </div>
+            <div class="db-icon-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                PostgreSQL
+            </div>
+            <div class="db-icon-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                MongoDB
+            </div>
+            <div class="db-icon-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+                Firebase
+            </div>
+            <div class="db-icon-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis">
+                Redis
+            </div>
+            <div class="db-icon-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite">
+                SQLite
+            </div>
+        </div>
+
+        <!-- ===== MERN STACK ===== -->
+        <section class="content-text">
+            <h3>Example Stack: MERN</h3>
+            <p>A common full stack combination I studied is the <strong>MERN stack</strong>:</p>
+            <ul>
+                <li><strong>M</strong>ongoDB &mdash; the NoSQL database that stores data as JSON-like documents</li>
+                <li><strong>E</strong>xpress.js &mdash; the lightweight backend web framework that runs on Node.js</li>
+                <li><strong>R</strong>eact &mdash; the frontend library for building dynamic user interfaces</li>
+                <li><strong>N</strong>ode.js &mdash; the server-side JavaScript runtime that executes backend code</li>
+            </ul>
+            <p>
+                The MERN stack is popular because the entire application — frontend and backend — is written in JavaScript. This reduces context switching for developers and makes sharing code between layers easier. Other popular stacks include MEAN (using Angular instead of React) and LAMP (Linux, Apache, MySQL, PHP).
+            </p>
+
+            <h3>Why Full Stack Skills Matter</h3>
+            <p>
+                Understanding both the frontend and backend gives a developer a significant advantage. They can see the complete picture of how an application works, communicate more effectively with specialist team members, and debug issues that span multiple layers. For a junior developer, full stack knowledge demonstrates both breadth and adaptability — qualities that employers consistently look for.
+            </p>
+        </section>
+
+        <!-- ===== WORKING EXAMPLE ===== -->
+        <h2>Working Example: Simulated Full Stack Data Flow</h2>
+        <p>The form below simulates what happens in a full stack application when a user submits data. In a real application, JavaScript would send an HTTP POST request to a backend server using <code>fetch()</code>, the server would validate the data and save it to a database, then return a JSON response. Here, JavaScript simulates that response to demonstrate the concept.</p>
+
+        <div class="interactive-box">
+            <h3 style="margin-top:0; color:#212121;">Simulate a Backend Request</h3>
+            <p style="font-size:0.9rem; color:#555;">Enter a username and click Submit. JavaScript will simulate a server response, just like a real backend API would return.</p>
+            <div class="demo-form">
+                <input type="text" id="fs-username" placeholder="Enter a username" class="demo-input">
+                <button id="fs-submit" class="btn">Submit to Server</button>
+            </div>
+            <div id="fs-response" class="fs-response-box" style="display:none;">
+                <p style="margin:0; font-size:0.85rem; color:#a5d6a7;">Simulated JSON response from the backend server:</p>
+                <pre id="fs-response-text" style="margin:8px 0 0; font-family:'Courier New', monospace; font-size:0.88rem; color:#69f0ae;"></pre>
+            </div>
+        </div>
+
+        <!-- ===== SCREENSHOT ===== -->
+        <h2>Code Evidence</h2>
+        <p style="color:#555; font-size:0.9rem;">Screenshot showing project structure:</p>
+        <img
+            src="fullstack.png"
+            alt="Full Stack Code Screenshot"
+            class="screenshot-img"
+            onerror="this.style.display='none'; document.getElementById('fs-placeholder').style.display='block';"
+        >
+       
+    </main>
+
+    <footer class="footer">
+        <p>CET138 Full Stack Development &mdash; Student Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

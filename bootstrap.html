@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap - CET138</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fullstack.html">Full Stack</a></li>
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html">CSS</a></li>
+            <li><a href="bootstrap.html" class="active">Bootstrap</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>Bootstrap Framework</h1>
+        <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?q=80&w=1000&auto=format&fit=crop" alt="Coding Frameworks" class="img-fluid mb-4" style="border-radius: 8px; max-height: 300px; width: 100%; object-fit: cover;">
+
+        <section class="mb-4">
+            <p>Bootstrap is a free, open-source CSS framework originally developed by engineers at Twitter. It provides a large collection of ready-made CSS classes and JavaScript components that allow developers to build responsive, professional-looking websites much more quickly than writing all the CSS from scratch.</p>
+
+            <h3>Why Use a Framework?</h3>
+            <p>Writing CSS from scratch for every project is time-consuming. Frameworks like Bootstrap solve common problems that every developer faces, such as making a layout work on different screen sizes, styling buttons consistently, and building navigation menus. By using Bootstrap, developers can focus on the unique parts of their project rather than reinventing the wheel.</p>
+
+            <h3>The 12-Column Grid System</h3>
+            <p>The most important feature of Bootstrap is its <strong>grid system</strong>. The page is divided into 12 invisible columns. You choose how many columns each section takes up using class names like <code>col-md-6</code> (half the width on medium screens) or <code>col-md-4</code> (one third). On small screens like mobile phones, columns automatically stack on top of each other, making the layout <strong>responsive</strong> by default.</p>
+
+            <h3>Breakpoints</h3>
+            <p>Bootstrap uses defined screen-width <strong>breakpoints</strong> to control layout at different sizes:</p>
+            <ul>
+                <li><code>col-</code> &mdash; applies to all screen sizes (extra small)</li>
+                <li><code>col-sm-</code> &mdash; small screens (576px and above)</li>
+                <li><code>col-md-</code> &mdash; medium screens (768px and above)</li>
+                <li><code>col-lg-</code> &mdash; large screens (992px and above)</li>
+            </ul>
+
+            <h3>Utility Classes</h3>
+            <p>Bootstrap also provides hundreds of <strong>utility classes</strong> for spacing, text alignment, colours, and more &mdash; for example, <code>mt-3</code> adds top margin, <code>text-center</code> centres text, and <code>d-flex</code> enables Flexbox. These save a lot of time compared to writing custom CSS for common adjustments.</p>
+        </section>
+
+        <h2 class="mb-3">Bootstrap Component Examples</h2>
+
+        <!-- GRID DEMO -->
+        <h4>Grid Layout</h4>
+        <p class="text-muted mb-3">The coloured boxes below use Bootstrap's grid. Resize your browser to see them stack on smaller screens.</p>
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="p-3 text-white text-center rounded" style="background-color:#3498db;">
+                    <strong>col-md-4</strong><br><small>1/3 width on medium+</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 text-white text-center rounded" style="background-color:#2ecc71;">
+                    <strong>col-md-4</strong><br><small>1/3 width on medium+</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 text-white text-center rounded" style="background-color:#e74c3c;">
+                    <strong>col-md-4</strong><br><small>1/3 width on medium+</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- BUTTONS DEMO -->
+        <h4>Button Styles</h4>
+        <p class="text-muted mb-3">Bootstrap provides several button styles using simple class names like <code>btn btn-primary</code>.</p>
+        <div class="mb-4 d-flex flex-wrap gap-2">
+            <button class="btn btn-primary">Primary</button>
+            <button class="btn btn-secondary">Secondary</button>
+            <button class="btn btn-success">Success</button>
+            <button class="btn btn-danger">Danger</button>
+            <button class="btn btn-warning">Warning</button>
+            <button class="btn btn-outline-primary">Outline</button>
+        </div>
+
+        <!-- CARDS DEMO -->
+        <h4>Card Components</h4>
+        <p class="text-muted mb-3">Bootstrap's card component is a flexible container for displaying grouped content.</p>
+        <div class="row g-3 mb-5">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Grid System</h5>
+                        <p class="card-text">This card sits inside a <code>col-md-6</code> column, so it takes up half the width on medium screens and wider.</p>
+                        <button class="btn btn-primary">Bootstrap Button</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Responsive Design</h5>
+                        <p class="card-text">Bootstrap's 12-column grid automatically collapses to a single column on small screens without any extra CSS.</p>
+                        <button class="btn btn-success">Success Button</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== MY PROJECT: BOOTSTRAP LIGHTBOX GALLERY ===== -->
+        <h2>My Project: Animal Gallery &mdash; Bootstrap Lightbox</h2>
+        <p>
+            The same gallery from the HTML and CSS pages is now built using a <strong>Bootstrap Modal lightbox</strong>.
+            Each thumbnail is laid out using Bootstrap's responsive grid. Clicking any image opens it
+            full-size in a centred Bootstrap Modal overlay. The close button and clicking the backdrop
+            both dismiss the modal &mdash; all handled entirely by Bootstrap's built-in JavaScript using
+            <code>data-bs-toggle</code> and <code>data-bs-target</code> attributes.
+            <strong>No custom JavaScript is needed.</strong>
+        </p>
+        <p>
+            <strong>Bootstrap classes demonstrated:</strong>
+            <code>row</code>, <code>g-3</code>, <code>col-6</code>, <code>col-md-4</code>,
+            <code>img-fluid</code>, <code>rounded</code>, <code>shadow-sm</code>,
+            <code>modal</code>, <code>modal-dialog-centered</code>, <code>modal-lg</code>,
+            <code>modal-header</code>, <code>modal-body</code>, <code>btn-close</code>.
+        </p>
+
+        <!-- Thumbnail grid — clicking each image opens its modal -->
+        <div class="row g-3 mb-2">
+            <div class="col-6 col-md-4">
+                <img src="dog.jpg" alt="Dog"
+                     class="img-fluid rounded shadow-sm w-100"
+                     style="height:140px; object-fit:cover; cursor:pointer;"
+                     data-bs-toggle="modal" data-bs-target="#modal1">
+            </div>
+            <div class="col-6 col-md-4">
+                <img src="cat.jpg" alt="Cat"
+                     class="img-fluid rounded shadow-sm w-100"
+                     style="height:140px; object-fit:cover; cursor:pointer;"
+                     data-bs-toggle="modal" data-bs-target="#modal2">
+            </div>
+            <div class="col-6 col-md-4">
+                <img src="lion.jpg" alt="Lion"
+                     class="img-fluid rounded shadow-sm w-100"
+                     style="height:140px; object-fit:cover; cursor:pointer;"
+                     data-bs-toggle="modal" data-bs-target="#modal3">
+            </div>
+            <div class="col-6 col-md-4">
+                <img src="cheetah.jpeg" alt="Cheetah"
+                     class="img-fluid rounded shadow-sm w-100"
+                     style="height:140px; object-fit:cover; cursor:pointer;"
+                     data-bs-toggle="modal" data-bs-target="#modal4">
+            </div>
+            <div class="col-6 col-md-4">
+                <img src="panda.jpg" alt="Panda"
+                     class="img-fluid rounded shadow-sm w-100"
+                     style="height:140px; object-fit:cover; cursor:pointer;"
+                     data-bs-toggle="modal" data-bs-target="#modal5">
+            </div>
+        </div>
+        <p class="text-muted mb-4" style="font-size:0.85rem;"><em>Click any image to open it full-size in a Bootstrap Modal lightbox.</em></p>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="modal1" tabindex="-1" aria-label="Dog" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Dog</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img src="dog.jpg" alt="Dog" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="modal2" tabindex="-1" aria-label="Cat" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Cat</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img src="cat.jpg" alt="Cat" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="modal3" tabindex="-1" aria-label="Lion" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Lion</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img src="lion.jpg" alt="Lion" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 4 -->
+        <div class="modal fade" id="modal4" tabindex="-1" aria-label="Cheetah" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Cheetah</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img src="cheetah.jpeg" alt="Cheetah" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 5 -->
+        <div class="modal fade" id="modal5" tabindex="-1" aria-label="Panda" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Panda</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img src="panda.jpg" alt="Panda" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2>Bootstrap Implementation Screenshot</h2>
+         <p style="color:#555; font-size:0.9rem;">Screenshot of Bootstrap implementation from my project:</p>
+        <img
+            src="bootstrapsc.png"
+            alt="Bootstrap Implementation Screenshot"
+            class="screenshot-img"
+            onerror="this.style.display='none'; document.getElementById('bootstrap-placeholder').style.display='block';"
+        >
+    </main>
+
+    <footer class="footer">
+        <p>CET138 Full Stack Development &mdash; Student Portfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

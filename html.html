@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - CET138</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="html.html" class="active">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1>HTML (HyperText Markup Language)</h1>
+      <img
+        src="https://cdn.pixabay.com/photo/2015/12/04/14/05/code-1076536_640.jpg"
+        alt="HTML Code"
+        class="page-image"
+      />
+
+      <!-- ===== WHAT IS HTML ===== -->
+      <section class="content-text">
+        <p>
+          HTML stands for <strong>HyperText Markup Language</strong>. It is the
+          standard language used to create and structure content on the web.
+          HTML was first created by Tim Berners-Lee in 1991 and the current
+          version is <strong>HTML5</strong>, which introduced many new semantic
+          elements and multimedia capabilities.
+        </p>
+        <p>
+          HTML is not a programming language — it does not have logic,
+          variables, or functions. Instead, it is a
+          <strong>markup language</strong>, meaning it uses special tags to
+          annotate content and tell the browser what each piece of content
+          represents. A browser reads the HTML and renders it as a visual web
+          page.
+        </p>
+
+        <h3>What is a Markup Language?</h3>
+        <p>
+          A markup language uses <strong>tags</strong> written inside angle
+          brackets to label content. Tags tell the browser what type of content
+          something is — a heading, a paragraph, a link, a table. Most tags come
+          in pairs: an opening tag like <code>&lt;p&gt;</code> and a closing tag
+          like <code>&lt;/p&gt;</code>. The content sits between them. Some tags
+          are self-closing, like <code>&lt;img&gt;</code> and
+          <code>&lt;br&gt;</code>, because they do not wrap around content.
+        </p>
+
+        <h3>HTML Attributes</h3>
+        <p>
+          Attributes add extra information to HTML elements. They are written
+          inside the opening tag and follow the format
+          <code>name="value"</code>. For example,
+          <code>&lt;a href="page.html" target="_blank"&gt;</code> has two
+          attributes: <code>href</code> sets the link destination and
+          <code>target="_blank"</code> opens it in a new tab. Common attributes
+          include <code>id</code>, <code>class</code>, <code>src</code>,
+          <code>alt</code>, <code>href</code>, <code>type</code>, and
+          <code>placeholder</code>.
+        </p>
+
+        <h3>Semantic HTML</h3>
+        <p>
+          HTML5 introduced <strong>semantic elements</strong> — tags whose names
+          describe their purpose. Instead of using a generic
+          <code>&lt;div&gt;</code> for everything, semantic tags like
+          <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+          <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>,
+          <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and
+          <code>&lt;footer&gt;</code> give meaning to the structure. This makes
+          code easier to read, improves accessibility for screen readers, and
+          helps search engines understand page content.
+        </p>
+
+        <h3>Forms in HTML</h3>
+        <p>
+          Forms are how users send data to a web server — for example, when
+          signing up, logging in, or making a purchase. A
+          <code>&lt;form&gt;</code> element has an <code>action</code> attribute
+          (where the data goes) and a <code>method</code> attribute (GET or
+          POST). Inside it you place input elements such as
+          <code>&lt;input type="text"&gt;</code>,
+          <code>&lt;input type="email"&gt;</code>,
+          <code>&lt;input type="password"&gt;</code>,
+          <code>&lt;textarea&gt;</code>, <code>&lt;select&gt;</code>, and
+          <code>&lt;button&gt;</code>.
+        </p>
+      </section>
+
+      <!-- ===== HTML TAGS TABLE ===== -->
+      <h2>Common HTML Tags Reference</h2>
+      <table class="tags-table">
+        <thead>
+          <tr>
+            <th>Tag</th>
+            <th>Name</th>
+            <th>Purpose</th>
+            <th>Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>&lt;h1&gt; – &lt;h6&gt;</code></td>
+            <td>Headings</td>
+            <td>
+              Define headings from most important (h1) to least important (h6).
+              Only one h1 per page.
+            </td>
+            <td><code>&lt;h1&gt;Page Title&lt;/h1&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;p&gt;</code></td>
+            <td>Paragraph</td>
+            <td>
+              Defines a block of text as a paragraph. Browser adds spacing above
+              and below.
+            </td>
+            <td><code>&lt;p&gt;Hello world&lt;/p&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;a&gt;</code></td>
+            <td>Anchor / Link</td>
+            <td>
+              Creates a hyperlink to another page or resource. Uses the
+              <code>href</code> attribute.
+            </td>
+            <td><code>&lt;a href="page.html"&gt;Click&lt;/a&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;img&gt;</code></td>
+            <td>Image</td>
+            <td>
+              Embeds an image. Self-closing. Uses <code>src</code> for file path
+              and <code>alt</code> for description.
+            </td>
+            <td><code>&lt;img src="cat.jpg" alt="A cat"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;ul&gt;</code></td>
+            <td>Unordered List</td>
+            <td>
+              Creates a bulleted list. Each item uses <code>&lt;li&gt;</code>.
+            </td>
+            <td><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;ol&gt;</code></td>
+            <td>Ordered List</td>
+            <td>
+              Creates a numbered list. Each item uses <code>&lt;li&gt;</code>.
+            </td>
+            <td>
+              <code>&lt;ol&gt;&lt;li&gt;Step 1&lt;/li&gt;&lt;/ol&gt;</code>
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;table&gt;</code></td>
+            <td>Table</td>
+            <td>
+              Creates a data table. Uses <code>&lt;tr&gt;</code> for rows,
+              <code>&lt;th&gt;</code> for headers, <code>&lt;td&gt;</code> for
+              cells.
+            </td>
+            <td>
+              <code
+                >&lt;table&gt;&lt;tr&gt;&lt;td&gt;Data&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;form&gt;</code></td>
+            <td>Form</td>
+            <td>
+              Creates an input form for collecting user data to send to a
+              server.
+            </td>
+            <td><code>&lt;form action="/submit"&gt;...&lt;/form&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;input&gt;</code></td>
+            <td>Input Field</td>
+            <td>
+              Creates a single-line input. The <code>type</code> attribute sets
+              its behaviour (text, email, password, checkbox).
+            </td>
+            <td><code>&lt;input type="text" placeholder="Name"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;div&gt;</code></td>
+            <td>Division</td>
+            <td>
+              A generic block container used to group elements for layout or
+              styling with CSS.
+            </td>
+            <td><code>&lt;div class="card"&gt;...&lt;/div&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;span&gt;</code></td>
+            <td>Span</td>
+            <td>
+              A generic inline container for styling a small piece of text
+              within a paragraph.
+            </td>
+            <td><code>&lt;span style="color:red"&gt;red&lt;/span&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;strong&gt;</code></td>
+            <td>Strong / Bold</td>
+            <td>
+              Marks text as important. Browsers typically display it in bold.
+            </td>
+            <td><code>&lt;strong&gt;Important&lt;/strong&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;em&gt;</code></td>
+            <td>Emphasis / Italic</td>
+            <td>
+              Marks text with emphasis. Browsers typically display it in
+              italics.
+            </td>
+            <td><code>&lt;em&gt;Emphasised&lt;/em&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>&lt;nav&gt;</code></td>
+            <td>Navigation</td>
+            <td>Semantic element that wraps a set of navigation links.</td>
+            <td>
+              <code
+                >&lt;nav&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/nav&gt;</code
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;header&gt;</code></td>
+            <td>Header</td>
+            <td>
+              Semantic element for the top section of a page or section, usually
+              containing a title or nav.
+            </td>
+            <td>
+              <code
+                >&lt;header&gt;&lt;h1&gt;Site&lt;/h1&gt;&lt;/header&gt;</code
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;footer&gt;</code></td>
+            <td>Footer</td>
+            <td>
+              Semantic element for the bottom section of a page, typically
+              containing copyright or contact info.
+            </td>
+            <td>
+              <code
+                >&lt;footer&gt;&lt;p&gt;&amp;copy;
+                2024&lt;/p&gt;&lt;/footer&gt;</code
+              >
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ===== BASIC STRUCTURE ===== -->
+      <section class="content-text">
+        <h3>Basic HTML Document Structure</h3>
+        <div class="code-block">
+          <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+
+    &lt;header&gt;
+      &lt;h1&gt;My Website&lt;/h1&gt;
+    &lt;/header&gt;
+
+    &lt;nav&gt;
+      &lt;a href="index.html"&gt;Home&lt;/a&gt;
+      &lt;a href="about.html"&gt;About&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;main&gt;
+      &lt;p&gt;This is a paragraph.&lt;/p&gt;
+      &lt;img src="photo.jpg" alt="A photo"&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+      &lt;p&gt;&amp;copy; 2024 My Website&lt;/p&gt;
+    &lt;/footer&gt;
+
+  &lt;/body&gt;
+&lt;/html&gt;
+</pre
+          >
+        </div>
+      </section>
+
+      <!-- ===== MY PROJECT: PLAIN HTML GALLERY ===== -->
+      <!-- This section uses ONLY plain HTML — no CSS classes, no Bootstrap, no JavaScript -->
+      <!-- It shows what a basic image gallery looks like using only HTML tags -->
+      <h2>My Project: Animal Image Gallery</h2>
+      <p>
+        Below is a simple image gallery built using
+        <strong>plain HTML only</strong> — no CSS styling, no Bootstrap, and no
+        JavaScript. This demonstrates the raw HTML structure of a gallery before
+        any styling is applied. Notice how the images are unstyled and simply
+        flow across the page as inline elements. In the following pages (CSS,
+        Bootstrap, JavaScript), the same gallery is progressively enhanced.
+      </p>
+
+      <!-- PLAIN HTML GALLERY - only HTML tags -->
+      <div>
+        <h3>Gallery</h3>
+        <p>
+          Images displayed using only &lt;img&gt; tags inside a &lt;div&gt;:
+        </p>
+
+        <div>
+          <img src="dog.jpg" alt="Animal 1" width="180" height="130" />
+          <img src="cat.jpg" alt="Animal 2" width="180" height="130" />
+          <img src="lion.jpg" alt="Animal 3" width="180" height="130" />
+          <img src="cheetah.jpeg" alt="Animal 4" width="180" height="130" />
+          <img src="panda.jpg" alt="Animal 5" width="180" height="130" />
+        </div>
+
+        <p>
+          <strong>What this shows:</strong> Without any CSS, the browser
+          displays images side by side as inline elements. They have no spacing,
+          no borders, no hover effects, and no layout structure. The only HTML
+          attributes used are <code>src</code> (image source),
+          <code>alt</code> (accessibility description), <code>width</code>, and
+          <code>height</code>.
+        </p>
+      </div>
+
+      <!-- ===== SCREENSHOT ===== -->
+      <h2>HTML Code Screenshot</h2>
+      <p style="color: #555; font-size: 0.9rem">
+        Screenshot of HTML code from my project:
+      </p>
+      <img
+        src="htmlsc.png"
+        alt="HTML Code Screenshot"
+        class="screenshot-img"
+        onerror="
+          this.style.display = 'none';
+          document.getElementById('html-placeholder').style.display = 'block';
+        "
+      />
+    </main>
+
+    <footer class="footer">
+      <p>CET138 Full Stack Development &mdash; Student Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

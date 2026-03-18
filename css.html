@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - CET138</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fullstack.html">Full Stack</a></li>
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html" class="active">CSS</a></li>
+            <li><a href="bootstrap.html">Bootstrap</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>CSS (Cascading Style Sheets)</h1>
+        <img src="https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19?q=80&w=1000&auto=format&fit=crop" alt="CSS Concept" class="page-image">
+
+        <!-- ===== WHAT IS CSS ===== -->
+        <section class="content-text">
+            <p>
+                CSS stands for <strong>Cascading Style Sheets</strong>. It is the language used to control the visual presentation of HTML documents. While HTML defines the structure and content of a web page, CSS defines how that content looks — its colours, fonts, spacing, sizing, and layout. Without CSS, every web page would look like a plain document: black text on a white background with no design.
+            </p>
+            <p>
+                CSS works by selecting HTML elements and then applying a set of style rules to them. For example, you could select all <code>&lt;h1&gt;</code> headings and make them green, or select elements with a specific class and give them a border and shadow. The power of CSS is that one stylesheet can control the appearance of an entire website of hundreds of pages.
+            </p>
+
+            <h3>Separation of Concerns</h3>
+            <p>
+                One of the most important principles in web development is <strong>separation of concerns</strong> — keeping structure (HTML), presentation (CSS), and behaviour (JavaScript) in separate files. This makes the codebase much easier to maintain. If you want to change the colour scheme of your entire website, you only edit the CSS file. You never need to touch the HTML. This principle is why external stylesheets (linked <code>.css</code> files) are strongly preferred over inline styles or internal style blocks.
+            </p>
+
+            <h3>The Three Ways to Apply CSS</h3>
+            <p>There are three methods for applying CSS to an HTML page, each with different use cases:</p>
+            <ul>
+                <li>
+                    <strong>Inline CSS</strong> — written directly on an HTML element using the <code>style</code> attribute: <code>&lt;p style="color: red; font-size: 1.2rem;"&gt;</code>. This overrides all other styles but is not reusable and should only be used sparingly for one-off overrides.
+                </li>
+                <li>
+                    <strong>Internal CSS</strong> — written inside a <code>&lt;style&gt;</code> block in the HTML <code>&lt;head&gt;</code>. This applies only to the current page. It is useful for quick prototypes or single-page projects but does not scale well.
+                </li>
+                <li>
+                    <strong>External CSS</strong> — written in a separate <code>.css</code> file and linked using <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>. This is the standard, recommended approach. The same stylesheet can be shared across every page of a website, ensuring visual consistency.
+                </li>
+            </ul>
+
+            <h3>Selectors in Depth</h3>
+            <p>
+                CSS selectors determine which HTML elements a set of style rules applies to. Understanding selectors is fundamental to writing effective CSS.
+            </p>
+            <ul>
+                <li>
+                    <strong>Element selector</strong> — targets every element of a given type. For example, <code>p { line-height: 1.6; }</code> applies to every paragraph on the page.
+                </li>
+                <li>
+                    <strong>Class selector</strong> — targets all elements with a specific <code>class</code> attribute. Written with a dot prefix: <code>.card { border-radius: 8px; }</code>. Classes are reusable and are the most commonly used selector in real projects.
+                </li>
+                <li>
+                    <strong>ID selector</strong> — targets a single unique element with a specific <code>id</code> attribute. Written with a hash: <code>#header { background: green; }</code>. IDs should only be used once per page.
+                </li>
+                <li>
+                    <strong>Descendant selector</strong> — targets elements inside other elements: <code>.card p { color: grey; }</code> only styles paragraphs that are inside elements with the class <code>card</code>.
+                </li>
+                <li>
+                    <strong>Pseudo-class selector</strong> — targets an element in a specific state. For example, <code>a:hover { color: green; }</code> changes link colour when the mouse hovers over it. Other pseudo-classes include <code>:focus</code>, <code>:first-child</code>, and <code>:nth-child(n)</code>.
+                </li>
+            </ul>
+
+            <h3>The CSS Box Model</h3>
+            <p>
+                Every HTML element on a page is rendered as a rectangular box. The <strong>CSS Box Model</strong> describes the layers that make up that box, from the inside out:
+            </p>
+            <ul>
+                <li><strong>Content</strong> — the actual content of the element: text, image, or other HTML.</li>
+                <li><strong>Padding</strong> — transparent space between the content and the element's border. Adding padding makes the element larger without changing its visible boundary.</li>
+                <li><strong>Border</strong> — a visible line that wraps around the padding and content. Can be styled with width, style (solid, dashed, dotted), and colour.</li>
+                <li><strong>Margin</strong> — transparent space outside the border. Margin creates separation between one element and its neighbours. Unlike padding, margin does not have a background colour.</li>
+            </ul>
+            <p>
+                By default, if you set an element's <code>width</code> to 200px, that refers only to the content area — padding and border are added on top, making the actual rendered size larger. Setting <code>box-sizing: border-box</code> changes this so that the width includes padding and border, which is usually more intuitive and is used in most modern CSS projects.
+            </p>
+
+            <h3>Colours and Typography</h3>
+            <p>
+                CSS supports colours in many formats. <strong>Hex codes</strong> like <code>#2e7d32</code> are the most common. <strong>RGB</strong> values like <code>rgb(46, 125, 50)</code> give separate red, green, and blue channels from 0–255. <strong>RGBA</strong> adds an alpha channel for transparency: <code>rgba(46, 125, 50, 0.5)</code> makes the colour 50% transparent. <strong>Named colours</strong> like <code>green</code> are convenient for simple cases.
+            </p>
+            <p>
+                Typography is controlled with <code>font-family</code> (typeface), <code>font-size</code> (size in px, rem, or em), <code>font-weight</code> (bold, normal, or numeric values like 600), <code>line-height</code> (spacing between lines), and <code>letter-spacing</code>. Web fonts from services like Google Fonts can be imported using a <code>&lt;link&gt;</code> tag in the HTML head, giving access to hundreds of free typefaces.
+            </p>
+
+            <h3>Layout: Flexbox</h3>
+            <p>
+                <strong>Flexbox</strong> is a CSS layout model that makes it simple to align and distribute elements inside a container. Applying <code>display: flex</code> to a parent element turns its children into flexible items. Key properties include:
+            </p>
+            <ul>
+                <li><code>flex-direction</code> — sets whether items flow in a row (default) or column.</li>
+                <li><code>justify-content</code> — aligns items along the main axis (e.g. <code>center</code>, <code>space-between</code>, <code>flex-start</code>).</li>
+                <li><code>align-items</code> — aligns items along the cross axis (e.g. <code>center</code>, <code>stretch</code>).</li>
+                <li><code>flex-wrap</code> — allows items to wrap onto multiple lines when there is not enough space.</li>
+                <li><code>gap</code> — sets the spacing between items.</li>
+            </ul>
+            <p>
+                I used Flexbox throughout this portfolio — for the navigation bar, the card grid on the home page, and the gallery layout on this page.
+            </p>
+
+            <h3>Responsive Design with Media Queries</h3>
+            <p>
+                A <strong>media query</strong> applies CSS rules only when a certain condition is met — most commonly, a specific screen width. This is how one stylesheet can serve both a wide desktop layout and a narrow mobile layout without creating separate HTML files. For example, on a desktop the gallery shows images in a row, but on a mobile screen (under 600px wide) they stack into a single column.
+            </p>
+            <p>
+                Media queries use the <code>@media</code> rule followed by a condition in brackets: <code>@media (max-width: 600px) { ... }</code>. The CSS inside the braces only applies when the screen is 600px wide or narrower. This approach is called <strong>mobile-first responsive design</strong> when you write styles for small screens first and use media queries to add styles for larger screens.
+            </p>
+
+            <h3>Transitions and Hover Effects</h3>
+            <p>
+                CSS can animate property changes smoothly using the <code>transition</code> property. For example, <code>transition: background-color 0.3s ease</code> means that when the background colour changes (such as on hover), the change happens gradually over 0.3 seconds instead of instantly. Combined with <code>:hover</code> selectors, transitions create polished interactive effects that improve user experience without needing any JavaScript.
+            </p>
+
+            <h3>Example CSS Snippet</h3>
+            <div class="code-block">
+<pre>
+/* Style the body of the page */
+body {
+    background-color: #f0faf0;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+/* Target elements with class="card" */
+.card {
+    background: white;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+/* Lift card on hover using transform + transition */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(27, 94, 32, 0.12);
+}
+
+/* Flexbox gallery layout */
+.css-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+/* Style each gallery image */
+.css-gallery img {
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #a5d6a7;
+    transition: transform 0.3s ease;
+}
+
+/* Zoom image on hover */
+.css-gallery img:hover {
+    transform: scale(1.06);
+}
+
+/* Media query: stack images on small screens */
+@media (max-width: 600px) {
+    .css-gallery img {
+        width: 100%;
+        height: auto;
+    }
+}
+</pre>
+            </div>
+        </section>
+
+        
+
+        <!-- ===== LIVE CSS DEMONSTRATOR ===== -->
+        <h2>Working Example: Live CSS Property Demonstrator</h2>
+        <p>Click the buttons below to apply different CSS properties to the box in real time. This demonstrates how CSS controls visual appearance.</p>
+
+        <div class="interactive-box">
+            <div id="css-demo-box">This box is styled by CSS</div>
+            <div class="css-btn-group">
+                <button class="btn css-demo-btn" data-prop="color" data-val="#c62828" data-label="color: #c62828">Red Text</button>
+                <button class="btn css-demo-btn" data-prop="background" data-val="#fff9c4" data-label="background: #fff9c4">Yellow Background</button>
+                <button class="btn css-demo-btn" data-prop="borderRadius" data-val="50px" data-label="border-radius: 50px">Rounded Corners</button>
+                <button class="btn css-demo-btn" data-prop="fontSize" data-val="1.4rem" data-label="font-size: 1.4rem">Larger Font</button>
+                <button class="btn css-demo-btn" data-prop="border" data-val="3px solid #2e7d32" data-label="border: 3px solid green">Add Border</button>
+                <button class="btn" id="css-reset-btn">Reset</button>
+            </div>
+            <p id="css-applied-label" style="margin-top:12px; font-size:0.85rem; color:#2e7d32; font-family:'Courier New', monospace;"></p>
+        </div>
+
+        <!-- ===== CSS GALLERY ===== -->
+        <!-- Same 5 animal images as html.html but now styled with CSS classes -->
+        <h2>My Project: Animal Gallery Styled with CSS</h2>
+        <p>
+            Below is the <strong>same gallery from the HTML page</strong>, but now styled using CSS. The <code>.css-gallery</code> class applies Flexbox layout, spacing, rounded corners, green borders, and a smooth hover zoom effect. Compare this to the plain HTML gallery to clearly see what CSS adds.
+        </p>
+        <p>
+            <strong>CSS properties demonstrated:</strong> <code>display: flex</code>, <code>flex-wrap</code>, <code>gap</code>, <code>justify-content</code>, <code>width</code>, <code>height</code>, <code>object-fit: cover</code>, <code>border-radius</code>, <code>border</code>, <code>transition</code>, and <code>transform: scale()</code> on hover.
+        </p>
+
+        <!-- CSS gallery - uses .css-gallery class from style.css -->
+        <div class="css-gallery">
+            <img src="dog.jpg" alt="Animal 1">
+            <img src="cat.jpg" alt="Animal 2">
+            <img src="lion.jpg" alt="Animal 3">
+            <img src="cheetah.jpeg" alt="Animal 4">
+            <img src="panda.jpg" alt="Animal 5">
+        </div>
+
+        <!-- ===== SCREENSHOT ===== -->
+        <h2>CSS Code Screenshot</h2>
+        <p style="color:#555; font-size:0.9rem;">Screenshot of CSS code from my project:</p>
+        <img
+            src="csssc.png"
+            alt="CSS Code Screenshot"
+            class="screenshot-img"
+            onerror="this.style.display='none'; document.getElementById('css-placeholder').style.display='block';"
+        >
+       
+    </main>
+
+    <footer class="footer">
+        <p>CET138 Full Stack Development &mdash; Student Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
